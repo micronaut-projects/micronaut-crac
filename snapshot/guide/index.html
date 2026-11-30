@@ -24,7 +24,7 @@
         }
     </script>
     <style type="text/css">
-        .lang-java { display: block }; .lang-python { display: block }; .lang-kotlin { display: block }; .lang-groovy { display: block }; .lang-scala { display: block }; 
+        
     </style>
 </head>
 
@@ -200,6 +200,15 @@
 &lt;/dependency&gt;</code></pre>
 </div>
 </div>
+<div class="listingblock multi-language-sample">
+<div class="title"></div>
+<div class="content">
+<pre class="highlightjs highlight"><code class="language-toml hljs" data-lang="pyronaut">[tool.pyronaut.dependencies]
+runtime = [
+    <span class="hljs-string">"io.micronaut.crac:micronaut-crac"</span>,
+]</code></pre>
+</div>
+</div>
 </p>
 </div>
 
@@ -242,7 +251,8 @@
 </div>
 <div class="listingblock multi-language-sample">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-toml hljs" data-lang="toml">datasources = {default = {allow-pool-suspension = true}}</code></pre>
+<pre class="highlightjs highlight"><code class="language-toml hljs" data-lang="toml">[datasources.default]
+allow-pool-suspension = true</code></pre>
 </div>
 </div>
 <div class="listingblock multi-language-sample">
@@ -325,7 +335,11 @@ crac.redis.connection-enabled=false</code></pre>
 </div>
 <div class="listingblock multi-language-sample">
 <div class="content">
-<pre class="highlightjs highlight"><code class="language-toml hljs" data-lang="toml">crac = {redis = {enabled = false, client-enabled = false, cache-enabled = false, connection-enabled = false}}</code></pre>
+<pre class="highlightjs highlight"><code class="language-toml hljs" data-lang="toml">[crac.redis]
+enabled = false
+client-enabled = false
+cache-enabled = false
+connection-enabled = false</code></pre>
 </div>
 </div>
 <div class="listingblock multi-language-sample">
