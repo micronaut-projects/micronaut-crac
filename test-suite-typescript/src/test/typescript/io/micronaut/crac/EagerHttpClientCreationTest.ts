@@ -21,7 +21,11 @@ export class EagerHttpClientCreationTest {
 
     @Test
     async testClient(): Promise<void> {
-        Assertions.assertEquals("ok", await this.client.retrieve("/eager")); // <3>
+        try {
+            Assertions.assertEquals("ok", await this.client.retrieve("/eager")); // <3>
+        } finally {
+            this.client.close();
+        }
     }
     //end::test[]
 }

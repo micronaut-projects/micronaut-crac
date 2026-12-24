@@ -23,7 +23,10 @@ class EagerHttpClientCreationTest:
 
     @Test
     def test_client(self):
-        assert self.client.toBlocking().retrieve("/eager") == "ok"  # <3>
+        try:
+            assert self.client.toBlocking().retrieve("/eager") == "ok"  # <3>
+        finally:
+            self.client.close()
     # end::test[]
 
 
