@@ -8,7 +8,7 @@ import org.crac.Resource
 @Requires(property = "spec.name", value = OrderedResourceCheckpointSimulatorTest.SPEC_NAME)
 //tag::resource[]
 @Singleton
- class ResourceBeanResource implements OrderedResource { // <1>
+class ResourceBeanResource implements OrderedResource { // <1>
 
     private final ResourceBean resourceBean
 
