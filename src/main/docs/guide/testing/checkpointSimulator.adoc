@@ -8,6 +8,9 @@ snippet::io.micronaut.crac.ResourceBean[tags=bean,indent=0,title=A resource bean
 
 <1> A simulated state for the bean
 
+[.lang-typescript]
+NOTE: Each event loop has its own instance of a bean. A bean that keeps state which a checkpoint has to change needs `@OneObject` from `java:io.micronaut.context.typescript`, as here, so that there is only one.
+
 An OrderedResource which will stop the ResourceBean before a checkpoint and start it again after a restore.
 
 snippet::io.micronaut.crac.ResourceBeanResource[tags=resource,indent=0,title=An `OrderedResouce` for the bean]
